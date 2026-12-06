@@ -1203,7 +1203,7 @@ static int char_mmo_chars_fromsql(struct char_session_data *sd, uint8 *buf, int 
 	      "`agi`, `vit`, `int`, `dex`, `luk`, `max_hp`, `hp`, `max_sp`, `sp`, `status_point`, `skill_point`, "        //
 	      "`option`, `karma`, `manner`, `hair`, `hair_color`, `clothes_color`, `body`, `weapon`, `shield`, "          //
 	      "`head_top`, `head_mid`, `head_bottom`, `last_map`, `rename`, `delete_date`, `robe`, `slotchange`, "        //
-	      "`unban_time`, `sex`, `title_id`,` inventory_size`"                                                         //
+	      "`unban_time`, `sex`, `title_id`, `inventory_size`"                                                         //
 	      " FROM `%s` WHERE `account_id`='%d' AND `char_num` < '%d'",                                                 //
 	      char_db, sd->account_id, MAX_CHARS)
 	  || SQL_ERROR == SQL->StmtExecute(stmt)
