@@ -22,6 +22,14 @@ If you are reading this in a text editor, simply ignore this section
 ### Removed
 -->
 
+## [v2026.10+3] `October 2026` `PATCH 3`
+
+### Fixed
+
+- Fixed a compiler error under gcc-12 inside `fifo_buffer`. (#3525)
+- Fixed a CodeQL warning where some sscanf usage wasn't checking for EOF value. (#3535)
+- Fixed a SQL error in `char_mmo_chars_fromsql` that was caused by tidy up commits before `clang-format` commits. (#3526)
+
 ## [v2026.10+2] `October 2026` `PATCH 2`
 
 ### Changed
